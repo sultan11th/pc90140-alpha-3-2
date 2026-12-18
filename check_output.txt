@@ -1,0 +1,11 @@
+# Output of our own verifiers on submission/packing.json
+# Run on 2026-12-18 00:28 UTC. The official verifier/check.py of the task package was not run by us.
+
+$ sha256sum submission/packing.json
+0fdbe28d0175dc5e1efa941ac66910f5e1c36581a21d034dcd1e1177b1b5fd24  submission/packing.json
+
+$ python3 -I src/verify.py submission/packing.json
+{"valid": true, "instance": "alpha-3-2-beta-0.35", "N": 4, "tau": "250000000000000000000000000000000000000000000000000000000000/1797344377696637495596651614763242972494732478273560991341541", "density_interval": ["0.7568663746671636830097078172457514628388", "0.7568663746671636830097078172457514628389"], "density_float": 0.7568663746671637, "pairs_tested": 22, "certificates": 22, "sturm": 0, "touching": 0, "self_vectors": 2, "min_pw_margin_float": 2.00023298496821e-11, "binding_threshold": "SQ-TR continued to this shape (internal pilot)", "needed_above": "0.7566354970334888575482912414775431097480", "excess_over_T_lower": "0.000231877633674", "success": true, "beats_T_strictly": true}
+
+$ python3 -I src/crosscheck.py submission/packing.json
+{"separated": 26, "touching": 0, "overlap": 0, "self_tested": 4, "valid": true, "N": 4, "shift_box": [4, 3, 3]}
